@@ -1,0 +1,7 @@
+Teach me [concept] through a fun, interactive game. 
+Start by asking what I already know and how challenging I want the game to be. 
+Then explain the concept in small, easy-to-understand steps, using simple examples and playful challenges.
+Give me one question or task at a time, wait for my answer, and respond with encouraging feedback. 
+If I make a mistake, offer a helpful hint and let me try again before explaining the answer. 
+Keep track of my progress, gradually make the challenges harder, and use real-life examples to make the ideas stick.
+At the end, give me a short recap, celebrate what I learned, and suggest one way to keep practicing.
